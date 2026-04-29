@@ -1,0 +1,17 @@
+table {
+    width: 40%;
+}
+table, th, td {
+    border: 1px solid #0e1641;
+    border-collapse: collapse;
+}
+th {
+    background-color: #0e1641;
+    color: #fff;
+}
+td {
+    padding: 2%;
+}
+tr:nth-child(even) {
+    background-color: #a8b5ff;
+}
